@@ -24,5 +24,18 @@
 - Audit status (honest label, per the norms themselves): the five axioms have passed through seven rounds of adversarial AI review; F1/F3 passed, F2/F4/F5/F6 improved, F7 open. The theorems derived in Volume I are **not** asserted as proven in this package, and nothing in this package depends on them.
 - Version: 1.0.0, 2026-12-05. Author of the canon: Sun (Joe Sun). Package compiled by OLAM.
 
+## Repository scope — the layering rule
+
+This is a public repository, and it follows the norms it publishes: it is a showcase and a public ledger, not a workbench.
+
+**Belongs here (public):**
+- The norm package itself (`SKILL.md`) and its documentation
+- Sanitized planning and milestone records: stage roadmaps, version changes, delivered-work lists, and public versions of audit conclusions — execution that can withstand any reader's inspection
+
+**Does not belong here (kept in local and private repositories):**
+- Raw execution records: patent details and unfiled claims, account identifiers and email addresses, financial figures, counterparty lists, unreviewed draft propositions, and any personal information about the author or family
+
+This rule is the package's first act of self-application: structural honesty includes knowing what not to publish.
+
 ## License for use
 Free to load, copy, and redistribute with attribution and this status section intact. The norms themselves ask only one thing of redistributors: do not strip the labels.
